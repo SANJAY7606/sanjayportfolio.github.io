@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjay | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="flow.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">Sanjay<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-wrapper">
+                <img src="profile.jpeg" alt="Sanjay" class="profile-pic">
+            </div>
+            <h1>Hi, I'm <span class="highlight">Sanjay</span></h1>
+            <div class="typing-container">
+                <span id="typed-text"></span><span class="cursor">|</span>
+            </div>
+            <p class="hero-description">An Electronics & Communication Engineering student specializing in hardware-software integration, full-stack development, and embedded systems.</p>
+            <a href="#projects" class="btn primary-btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal">
+        <h2 class="section-title">About Me</h2>
+        <div class="card max-w">
+            <p>I am a 7th-semester Electronics & Communication Engineering student at Coorg Institute of Technology (VTU). I have a strong foundation in both physical hardware design and intelligent software logic. I enjoy building scalable systems, optimizing processor architectures, and developing clean, efficient code.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="reveal">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="card skill-card">
+                <h3>Hardware & VLSI</h3>
+                <p>RISC-V Architecture, Verilog, FPGA Design, CMOS</p>
+            </div>
+            <div class="card skill-card">
+                <h3>Software Development</h3>
+                <p>Python, C/C++, Logic Engines, Algorithms</p>
+            </div>
+            <div class="card skill-card">
+                <h3>Web Technologies</h3>
+                <p>HTML5, CSS3, JavaScript, Responsive Design</p>
+            </div>
+            <div class="card skill-card">
+                <h3>Tools & Systems</h3>
+                <p>Git, GitHub, Linux/Bash, VS Code</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section: click a card to open its working flow -->
+    <section id="projects" class="reveal">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="project-list">
+            <div class="card project-card" data-id="rv" tabindex="0" role="button" aria-label="Open the working flow of the RISC-V processor">
+                <h3>32-Bit Single-Cycle RISC-V Processor</h3>
+                <p>Designed and simulated a complete 32-bit processor core using Verilog, targeting Xilinx FPGA hardware to optimize clock efficiency and logic flow.</p>
+            </div>
+            <div class="card project-card" data-id="dp" tabindex="0" role="button" aria-label="Open the working flow of the data processing engine">
+                <h3>Automated Data Processing Engine</h3>
+                <p>Developed a high-performance Python application utilizing advanced string operations and dynamic arrays for rapid data parsing and algorithmic sorting.</p>
+            </div>
+            <div class="card project-card" data-id="sa" tabindex="0" role="button" aria-label="Open the working flow of the smart agriculture system">
+                <h3>Smart Agriculture Monitoring System</h3>
+                <p>IoT-based smart farming system using a NodeMCU ESP8266, soil moisture and PIR sensors, a Firebase Realtime Database and an MIT App Inventor app to monitor and control the water pump remotely.</p>
+            </div>
+            <div class="card project-card" data-id="fl" tabindex="0" role="button" aria-label="Open the working flow of Farm Link LoRa">
+                <h3>Farm Link LoRa</h3>
+                <p>Precision agriculture monitoring system using LoRa wireless telemetry. Second place at the AVISHKAR 2025 project exhibition.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+        <h2 class="section-title">Get In Touch</h2>
+        <form id="contact-form" class="card">
+            <div class="input-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="john@example.com" required>
+            </div>
+            <div class="input-group">
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="How can I help you?" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn primary-btn w-full">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sanjay. Designed and built for professional growth.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="flow.js"></script>
+</body>
+</html>
